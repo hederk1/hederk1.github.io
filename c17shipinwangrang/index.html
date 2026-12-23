@@ -1,0 +1,1080 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>c17视频网_高清短视频在线观看_c17视频网精选视频资源</title>
+<meta name="description" content="c17视频网是专注高清短视频与原创影像聚合的中文视频平台，提供精选视频资源分类浏览、专题推荐与创作者内容，界面清爽加载快速，手机电脑随时畅看。">
+<meta name="keywords" content="c17视频网,高清短视频,在线观看,原创影像,视频资源">
+<meta name="theme-color" content="#12304a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#12304a;
+  --main-2:#1e5b86;
+  --accent:#e8892b;
+  --accent-soft:#fdf0e2;
+  --ink:#1a2733;
+  --muted:#5d7183;
+  --line:#dbe4ec;
+  --bg:#f5f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,48,74,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 1.1rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px}
+
+/* 顶部 */
+.topbar{
+  background:linear-gradient(120deg,#12304a,#1e5b86 60%,#2a7ba8);
+  color:#eaf3fa;
+  font-size:.85rem;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding-top:.45rem;padding-bottom:.45rem;flex-wrap:wrap}
+.topbar span{opacity:.85}
+
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-size:1.32rem;font-weight:800;color:var(--main);letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--main)}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--main-2),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(30,91,134,.35);
+}
+.menu-toggle{
+  margin-left:auto;display:none;background:var(--main);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.menu-toggle:hover{background:var(--main-2)}
+nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{
+  display:block;padding:.45rem .78rem;border-radius:9px;color:var(--ink);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus{background:var(--accent-soft);color:var(--main);text-decoration:none}
+nav a.active{background:var(--main);color:#fff}
+
+/* 搜索 */
+.searchbox{display:flex;gap:.4rem;margin-left:auto}
+.searchbox input{
+  padding:.5rem .8rem;border:1px solid var(--line);border-radius:9px;
+  font-size:.92rem;min-width:11rem;background:#fff;color:var(--ink);
+}
+.searchbox input:focus{border-color:var(--main-2);outline:none;box-shadow:0 0 0 3px rgba(30,91,134,.15)}
+.searchbox button{
+  border:0;border-radius:9px;padding:.5rem 1rem;background:var(--accent);color:#fff;
+  font-weight:700;cursor:pointer;font-size:.92rem;transition:filter .2s;
+}
+.searchbox button:hover{filter:brightness(1.08)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 85% 10%,rgba(232,137,43,.22),transparent 60%),
+    linear-gradient(140deg,#0f2a40,#1e5b86 70%,#2b7fa8);
+  color:#eaf3fa;padding:3.2rem 0 3.4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% 40%;height:130%;
+  background:radial-gradient(circle at 50% 0,rgba(255,255,255,.10),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:2.15rem;line-height:1.35;margin:.4rem 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffce9a}
+.hero p.lead{font-size:1.05rem;color:#d3e4f0;margin:0 0 1.6rem;max-width:38em}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.tags span{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.28rem .8rem;border-radius:999px;font-size:.85rem;color:#e9f4fb;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:11px;font-weight:700;
+  cursor:pointer;border:0;font-size:.98rem;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,137,43,.35)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;color:#fff;box-shadow:0 12px 26px rgba(232,137,43,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.96);border-radius:18px;padding:1.2rem;
+  box-shadow:0 20px 50px rgba(8,28,44,.35);color:var(--ink);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card h2{font-size:1.02rem;margin:.9rem 0 .35rem}
+.hero-card p{font-size:.88rem;color:var(--muted);margin:0}
+
+/* 通用 section */
+section{padding:3.1rem 0}
+.sec-head{margin-bottom:1.9rem}
+.sec-head .eyebrow{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+}
+.sec-head h2{font-size:1.7rem;margin:.25rem 0 .5rem;color:var(--main)}
+.sec-head p{color:var(--muted);margin:0;max-width:52em}
+.alt{background:#fff}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(18,48,74,.16);border-color:#bcd2e3}
+.card figure{margin:0;position:relative;overflow:hidden}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .35s}
+.card:hover figure img{transform:scale(1.05)}
+.card .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,48,74,.86);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;font-weight:600;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.06rem;margin:0;color:var(--main);line-height:1.5}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0}
+.meta{display:flex;gap:.7rem;flex-wrap:wrap;font-size:.78rem;color:#7d8fa0;margin-top:auto}
+.actions{display:flex;gap:.5rem;margin-top:.6rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#f0f6fa;color:var(--main);border-radius:999px;
+  padding:.28rem .75rem;font-size:.8rem;cursor:pointer;font-weight:600;transition:all .2s;
+}
+.chip:hover{background:#dceaf5;border-color:#b9d1e3}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* 筛选条 */
+.filterbar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem}
+.filterbar .label{font-size:.88rem;color:var(--muted);font-weight:700}
+.empty-note{
+  display:none;background:#fff3e4;border:1px solid #f5d3ab;color:#8a5213;
+  padding:.8rem 1rem;border-radius:12px;font-size:.92rem;
+}
+.empty-note.show{display:block}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.6rem;color:var(--main-2);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* 文章式内容 */
+.prose{max-width:820px}
+.prose h3{color:var(--main);font-size:1.15rem;margin:1.6rem 0 .5rem}
+.prose p{margin:0 0 .95rem;color:#2c3b49}
+.prose ul{padding-left:1.2rem;color:#2c3b49}
+.prose li{margin-bottom:.45rem}
+
+/* 时间线 */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding-left:2.2rem;margin-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem;color:var(--main)}
+.timeline time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.timeline p{font-size:.9rem;color:var(--muted);margin:.25rem 0 0}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;box-shadow:var(--shadow)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:var(--main);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.35rem;color:var(--accent);line-height:1;transition:transform .2s}
+.faq details[open] summary::after{content:"–"}
+.faq summary:hover{background:#f3f8fb}
+.faq .answer{padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--muted);margin:0}
+
+/* CTA */
+.cta{
+  background:linear-gradient(125deg,#12304a,#1e5b86 65%,#2b7fa8);
+  border-radius:20px;color:#eaf3fa;padding:2.4rem 2rem;text-align:center;
+  box-shadow:0 18px 40px rgba(18,48,74,.25);
+}
+.cta h2{font-size:1.55rem;margin:0 0 .7rem}
+.cta p{margin:0 auto 1.5rem;max-width:42em;color:#d3e4f0;font-size:.98rem}
+.cta .hero-actions{justify-content:center}
+
+/* 侧栏式双栏 */
+.two-col{display:grid;grid-template-columns:1.4fr .6fr;gap:2rem;align-items:start}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+.side-card h3{margin:.1rem 0 .8rem;font-size:1rem;color:var(--main)}
+.side-list{list-style:none;padding:0;margin:0}
+.side-list li{padding:.6rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--muted)}
+.side-list li:last-child{border-bottom:0}
+.side-list a{font-weight:600}
+
+/* 页脚 */
+footer.site{background:#0f2436;color:#b9cddd;padding:3rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:1.8rem;margin-bottom:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer.site p{font-size:.88rem;margin:0 0 .6rem;color:#9fb8cb}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.4rem;font-size:.88rem}
+footer.site a{color:#b9cddd}
+footer.site a:hover{color:var(--accent)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.13);padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8aa4b8}
+
+/* 浮动 */
+.floating{position:fixed;right:1rem;bottom:1rem;display:flex;flex-direction:column;gap:.6rem;z-index:60}
+.floating button{
+  width:46px;height:46px;border-radius:14px;border:0;background:var(--main);color:#fff;
+  font-size:1rem;cursor:pointer;box-shadow:0 8px 18px rgba(18,48,74,.3);transition:background .2s,transform .2s;
+}
+.floating button:hover{background:var(--accent);transform:translateY(-2px)}
+#toTop{display:none}
+#toTop.show{display:block}
+
+/* Toast / Modal */
+.toast{
+  position:fixed;left:50%;bottom:9%;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#12283b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 28px rgba(0,0,0,.28);transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(10,26,40,.55);display:none;place-items:center;
+  padding:1.2rem;z-index:80;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;color:var(--main);font-size:1.1rem}
+.modal p{font-size:.9rem;color:var(--muted);margin:0 0 1rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-size:.92rem;font-family:inherit;margin-bottom:.8rem;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--main-2);outline:none;box-shadow:0 0 0 3px rgba(30,91,134,.14)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+.btn-sm{padding:.5rem 1.1rem;border-radius:9px;font-size:.9rem;font-weight:700;cursor:pointer;border:1px solid var(--line);background:#f2f7fb;color:var(--main)}
+.btn-sm.primary{background:var(--main);border-color:var(--main);color:#fff}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .two-col{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero h1{font-size:1.85rem}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  nav{width:100%;display:none;padding-bottom:.4rem}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.1rem}
+  nav a{padding:.6rem .8rem}
+  .searchbox{width:100%;margin-left:0;order:5}
+  .searchbox input{flex:1;min-width:0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero{padding:2.2rem 0 2.6rem}
+  .hero h1{font-size:1.55rem}
+  .sec-head h2{font-size:1.35rem}
+  section{padding:2.3rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .cta{padding:1.8rem 1.2rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .hero h1{font-size:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>c17视频网 · 高清短视频与原创影像聚合平台</span>
+    <span>更新日期：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#main" aria-label="c17视频网 首页">
+      <span class="mark" aria-hidden="true">C17</span>
+      c17视频网
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#main" class="active">首页</a></li>
+        <li><a href="#channels">视频分类</a></li>
+        <li><a href="#selection">每日精选</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">站内资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+    <form class="searchbox" id="searchForm" role="search" aria-label="站内视频搜索">
+      <input type="search" id="searchInput" placeholder="搜索视频标签或标题" aria-label="搜索视频标签或标题">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="tags" aria-label="平台特色">
+          <span>高清画质</span><span>原创影像</span><span>分类清晰</span><span>移动端优先</span>
+        </div>
+        <h1 id="heroTitle">c17视频网：让每一次观看都<em>清晰、顺畅、有收获</em></h1>
+        <p class="lead">c17视频网专注高清短视频与原创影像的聚合与整理，从生活记录、技艺展示到自然风光与城市影像，用清晰的分类、稳定的加载与清爽的界面，把值得反复观看的内容稳稳托住。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#selection">浏览每日精选</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日推荐">
+        <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=900&q=70" alt="c17视频网每日精选短片拍摄现场的灯架与取景设备">
+        <h2>今日精选 · 城市清晨的第一束光</h2>
+        <p>c17视频网编辑团队以自然光为主线，串联起六段城市晨景短片，呈现同一条街道在不同时间里的呼吸节奏。</p>
+      </aside>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><strong>12,600+</strong><span>已整理视频条目</span></div>
+        <div class="stat"><strong>8</strong><span>主要影像分类</span></div>
+        <div class="stat"><strong>96%</strong><span>高清及以上画质占比</span></div>
+        <div class="stat"><strong>24h</strong><span>内容更新周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="channels" aria-labelledby="channelsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Channels</div>
+        <h2 id="channelsTitle">c17视频网的影像分类，按兴趣找到想看的</h2>
+        <p>分类不是把内容切成碎片，而是帮你在庞杂的影像里迅速定位。点击下方标签，可以即时筛选出对应的精选条目。</p>
+      </div>
+
+      <div class="filterbar" role="group" aria-label="按标签筛选视频">
+        <span class="label">标签筛选：</span>
+        <button class="chip on" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="城市" aria-pressed="false">城市</button>
+        <button class="chip" data-filter="自然" aria-pressed="false">自然</button>
+        <button class="chip" data-filter="手艺" aria-pressed="false">手艺</button>
+        <button class="chip" data-filter="生活" aria-pressed="false">生活</button>
+        <button class="chip" data-filter="幕后" aria-pressed="false">幕后</button>
+      </div>
+
+      <p class="empty-note" id="emptyNote" role="status">没有找到匹配的条目，试试其他标签或关键词。</p>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-tags="城市 生活" data-title="晨光里的城市街角">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="城市清晨街道上柔和的阳光与行人剪影，c17视频网城市短片素材">
+            <span class="badge">城市</span>
+          </figure>
+          <div class="card-body">
+            <h3>晨光里的城市街角</h3>
+            <p>以第一人称视角记录通勤路上的街角变化，从早餐铺的热气到公交站的第一班车，节奏轻缓。</p>
+            <div class="meta"><span>时长 4:12</span><span>1080P</span></div>
+            <div class="actions">
+              <button class="chip js-like" type="button">赞 <b>128</b></button>
+              <button class="chip js-fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="自然" data-title="溪谷四季的水声">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=70" alt="山谷间清澈溪流与绿色植被，c17视频网自然风光影像">
+            <span class="badge">自然</span>
+          </figure>
+          <div class="card-body">
+            <h3>溪谷四季的水声</h3>
+            <p>同一段溪谷在春夏秋冬的四种面貌，用固定机位与延时摄影呈现水量与色彩的年轮。</p>
+            <div class="meta"><span>时长 6:35</span><span>4K</span></div>
+            <div class="actions">
+              <button class="chip js-like" type="button">赞 <b>204</b></button>
+              <button class="chip js-fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="手艺 幕后" data-title="一张椅子的七十二道工序">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=70" alt="木工在工作台上打磨木制椅子的细节特写，c17视频网手艺记录">
+            <span class="badge">手艺</span>
+          </figure>
+          <div class="card-body">
+            <h3>一张椅子的七十二道工序</h3>
+            <p>跟随木作师傅从选料、开榫到上蜡，完整记录一把手工椅子的诞生过程与其中的分寸感。</p>
+            <div class="meta"><span>时长 12:48</span><span>1080P</span></div>
+            <div class="actions">
+              <button class="chip js-like" type="button">赞 <b>96</b></button>
+              <button class="chip js-fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="生活" data-title="一个人的周末厨房">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="厨房台面上摆放的食材与一只正在准备料理的手，c17视频网生活短片">
+            <span class="badge">生活</span>
+          </figure>
+          <div class="card-body">
+            <h3>一个人的周末厨房</h3>
+            <p>从买菜到收碗的两小时，用无解说音的画外环境声，讲一个普通人对一顿饭的认真。</p>
+            <div class="meta"><span>时长 8:03</span><span>1080P</span></div>
+            <div class="actions">
+              <button class="chip js-like" type="button">赞 <b>152</b></button>
+              <button class="chip js-fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="幕后 城市" data-title="一次夜景拍摄的完整流程">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="夜间城市灯光下摄像师调整三脚架的拍摄现场，c17视频网幕后花絮">
+            <span class="badge">幕后</span>
+          </figure>
+          <div class="card-body">
+            <h3>一次夜景拍摄的完整流程</h3>
+            <p>从堪景、布灯到后期调色，拆解一条夜景短片如何在有限预算内做出通透的层次。</p>
+            <div class="meta"><span>时长 10:20</span><span>4K</span></div>
+            <div class="actions">
+              <button class="chip js-like" type="button">赞 <b>177</b></button>
+              <button class="chip js-fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="自然 生活" data-title="阳台上的四季植物志">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=70" alt="阳台花盆中生长的绿色植物与浇水壶，c17视频网生活自然影像">
+            <span class="badge">自然</span>
+          </figure>
+          <div class="card-body">
+            <h3>阳台上的四季植物志</h3>
+            <p>一平方米的阳台，记录十余种植物从播种到落叶的一年，附上简单的养护节奏笔记。</p>
+            <div class="meta"><span>时长 7:26</span><span>1080P</span></div>
+            <div class="actions">
+              <button class="chip js-like" type="button">赞 <b>118</b></button>
+              <button class="chip js-fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="selection" class="alt" aria-labelledby="selectionTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Daily Picks</div>
+        <h2 id="selectionTitle">每日精选：c17视频网编辑的推荐理由</h2>
+        <p>推荐不是热度排行，而是编辑在大量素材中筛出的、值得慢下来看一遍的条目。每条都附有简短的观看建议。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="雪山夜空下的银河与山脊轮廓，c17视频网夜景延时精选">
+            <span class="badge">本周主推</span>
+          </figure>
+          <div class="card-body">
+            <h3>山脊之上的星轨延时：把八小时压缩成两分钟</h3>
+            <p>拍摄者在海拔两千米的观测点守了一整夜。画面从黄昏的天光过渡到银河升起，星点缓慢旋转。建议在较暗的环境下观看，注意亮度不要调得过高，以免丢失暗部银河的层次。</p>
+            <div class="meta"><span>延时摄影</span><span>时长 2:08</span><span>4K HDR</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=70" alt="城市街头橱窗与行人脚步的抓拍画面，c17视频网街头影像精选">
+            <span class="badge">编辑推荐</span>
+          </figure>
+          <div class="card-body">
+            <h3>街头的三十秒：一次不打招呼的抓拍实验</h3>
+            <p>固定机位、固定焦距、固定快门，摄影师在每个整点拍下同一段人行道三十秒。画面里出现又离开的行人，构成了城市最真实的节奏。适合喜欢观察型纪录短片的观众。</p>
+            <div class="meta"><span>纪录短片</span><span>时长 5:40</span><span>1080P</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=70" alt="海岸线海浪拍打沙滩的俯拍画面，c17视频网自然影像推荐">
+            <span class="badge">高画质</span>
+          </figure>
+          <div class="card-body">
+            <h3>海岸线的呼吸：退潮与涨潮之间的六小时</h3>
+            <p>用定点俯拍把潮水推进与退去的全过程压缩在四分钟内。水纹的流向、沙滩的湿度变化与光影移动同时发生，是理解自然节律的好素材，也常被用于创作参考。</p>
+            <div class="meta"><span>自然纪录</span><span>时长 4:00</span><span>4K</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=900&q=70" alt="剪辑工作台上的双屏显示器与时间轴界面，c17视频网幕后教学">
+            <span class="badge">幕后教学</span>
+          </figure>
+          <div class="card-body">
+            <h3>从素材到成片：一条三分钟短片的剪辑路径</h3>
+            <p>把同一条短片的三个剪辑版本并列拆开，对比节奏、留白与配乐选择上的差别。适合刚开始接触影像整理与剪辑的观众，跟着看一遍能省下不少试错时间。</p>
+            <div class="meta"><span>幕后解析</span><span>时长 13:15</span><span>1080P</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Guide</div>
+        <h2 id="guideTitle">在c17视频网看得更舒服的四个建议</h2>
+        <p>好内容也需要合适的观看方式。下面这些经验来自长期整理影像资料的编辑习惯，简单但实用。</p>
+      </div>
+      <div class="two-col">
+        <div class="prose">
+          <h3>一、先按标签定位，再按标题判断</h3>
+          <p>c17视频网的条目结构以标签为第一层入口、以标题与简介为第二层判断依据。当你带着明确目的来平台时，直接在顶部搜索框输入标签词，配合下方的标签筛选，会比逐页翻找效率高很多。筛选是即时生效的，输入关键词后卡片会立刻收拢到匹配的条目。</p>
+
+          <h3>二、画质与网络要匹配</h3>
+          <p>稳定流畅的观看体验取决于画质与带宽之间的平衡。1080P 适合大多数屏幕尺寸，4K 更适合大屏与近距离观看；如果在移动网络环境下出现缓冲，先把画质下调一级，等网络恢复再切回。多数高码率素材在较亮的环境下观看反而更清楚。</p>
+
+          <h3>三、给纪录片式内容留出完整时间</h3>
+          <p>平台上的纪录型条目时长多在四到十三分钟之间，这类内容的价值往往在结尾的收束处。建议一次性看完，中途暂停后继续放映常常会削弱节奏感。对于延时与定点拍摄的短片，留意画面角落的时间推进线索，会更容易理解作者的用意。</p>
+
+          <h3>四、收藏与标签笔记</h3>
+          <p>把想反复看的条目加入收藏，是整理自己观看偏好的快速方式。轻点卡片上的收藏按钮即可切换状态，再点一次取消。若某条内容的选题或手法让你有印象，也可以借助站内的幕后类条目，了解同类画面的实现方式，观看会从消费变成学习。</p>
+        </div>
+        <aside aria-label="观看小贴士">
+          <div class="side-card">
+            <h3>观看小贴士</h3>
+            <ul class="side-list">
+              <li>亮度建议与环境光接近，减少眼部负担。</li>
+              <li>4K 条目建议横屏全屏观看。</li>
+              <li>延时类短片适合连续观看，避免频繁暂停。</li>
+              <li>找不到内容时，换一个更短的标签词试试。</li>
+              <li>每天固定时段浏览，新条目上架节奏更稳定。</li>
+            </ul>
+          </div>
+          <div class="side-card" style="margin-top:1.1rem">
+            <h3>内容质量说明</h3>
+            <p style="font-size:.9rem;color:var(--muted);margin:0">c17视频网对收录条目做基础质量核查：画面清晰度、音频完整性与标题描述一致性。发现异常条目可通过页面反馈按钮提交，编辑会在一个工作日内复核。</p>
+            <button class="chip js-report" type="button" style="margin-top:.8rem">提交反馈</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">News</div>
+        <h2 id="newsTitle">站内资讯与内容动态</h2>
+        <p>关于平台内容策展、技术优化与创作者协作的近况，帮助你了解c17视频网正在做些什么。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-02">2026年12月2日</time>
+          <h3>夜景与低光专题上线，新增 4K 观测类条目</h3>
+          <p>配合冬季观星季，平台整理了低光环境下的影像条目，涵盖星轨延时、海面月光与城市夜景三个方向，并在描述中标注了建议观看亮度。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <h3>搜索与标签筛选体验优化</h3>
+          <p>搜索框新增即时提示反馈，输入内容后可直接定位到匹配的标签；卡片筛选状态支持一键清除，移动端折叠导航的展开速度也做了调整。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>影像整理规范第二版发布</h3>
+          <p>平台内容团队更新了条目命名与简介撰写规范，统一以“拍摄主题＋观看要点”的形式组织文字，减少模糊描述，帮助观众在浏览时更快做出判断。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-09">2026年11月9日</time>
+          <h3>创作者内容协作通道开启</h3>
+          <p>面向独立影像与手工记录方向的创作者，平台开设了内容推荐入口。提交的作品经基础核查后，可进入每日精选候选池，与编辑团队一同打磨描述与标签。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-01">2026年11月1日</time>
+          <h3>移动端首屏加载优化完成</h3>
+          <p>通过图片懒加载与尺寸压缩，移动端首屏渲染时间平均缩短约三成，弱网环境下的卡片浏览更加顺畅，滑动手感明显改善。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faqTitle">常见问题解答</h2>
+        <p>关于使用方式、内容收录与反馈处理的常见疑问，点击任一条目展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>c17视频网的内容是如何整理的？</summary>
+          <p class="answer">平台以标签体系组织内容，每个条目包含主题分类、时长、画质标识与简短观看建议。编辑在收录时会对画面清晰度与音频完整性做基础核查，并确保标题与简介和实际内容一致，减少描述偏差带来的误判。</p>
+        </details>
+        <details>
+          <summary>搜索没有结果怎么办？</summary>
+          <p class="answer">可以先缩短关键词，只保留一个核心标签，例如“城市”“自然”或“手艺”，再进行筛选。也可清除当前选中的标签后重新浏览全部条目。若确有内容需求但站内暂未收录，可通过页面下方的反馈入口提交，编辑会记录并评估。</p>
+        </details>
+        <details>
+          <summary>收藏与点赞有什么区别？</summary>
+          <p class="answer">点赞代表对这条内容的认可，数字会即时变化；收藏则是为自己留存一份待看清单，便于之后回到条目继续观看。两者互不影响，可同时使用，再次点击即可取消。</p>
+        </details>
+        <details>
+          <summary>在移动端观看需要注意什么？</summary>
+          <p class="answer">建议横屏观看并开启全屏，同时保持画质与网络状况匹配。页面采用响应式布局，导航会自动折叠为可展开的菜单，搜索框在窄屏下移至独立一行，整体在手机端依然保持可读性。</p>
+        </details>
+        <details>
+          <summary>如何反馈内容异常或描述不符？</summary>
+          <p class="answer">点击任意“提交反馈”按钮即可打开反馈窗口，填写问题类型与简要说明后提交。编辑团队通常会在一个工作日内复核，确认问题后会对条目描述或收录状态做出调整。</p>
+        </details>
+        <details>
+          <summary>平台支持内容推荐或投稿吗？</summary>
+          <p class="answer">支持。面向独立影像与手工记录方向的创作者，平台开放了内容推荐入口。提交时请附上内容主题、时长与简要说明，经基础核查后可进入每日精选候选池，由编辑团队联系确认细节。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">现在开始，把想看的影像留在收藏夹里</h2>
+        <p>浏览今日精选、按标签筛选感兴趣的方向，或者直接提交你的内容推荐。c17视频网会持续以清爽的界面与稳定的加载，陪伴每一次观看。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#selection">查看每日精选</a>
+          <button class="btn btn-ghost js-share" type="button">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">About</div>
+        <h2 id="contactTitle">关于c17视频网</h2>
+      </div>
+      <div class="prose">
+        <p>c17视频网是一个面向中文用户的高清短视频与原创影像聚合平台，关注内容本身的清晰度、结构感与可看性。我们相信影像的价值不止于“看过”，而在于被理解、被记住、被再次打开。因此平台在收录环节坚持内容与描述一致，在浏览环节坚持界面克制、层级清晰，在移动端坚持首屏轻量。</p>
+        <p>平台的主要内容方向包括城市影像、自然风光、手工技艺、日常记录与创作幕后五类。不同方向的内容以统一的标签体系串联，让兴趣边界清晰可见，也让跨方向的偶遇成为可能。对于喜欢慢慢看、反复看的人，平台希望这些被整理好的条目，能成为一份可以安心的观看清单。</p>
+        <p>在技术层面，页面采用语义化结构与响应式布局，自适应手机、平板与桌面多种屏幕宽度；图片按需加载并控制体积，保证在常见网络条件下的打开速度。每一次改动都以“是否让观看变得更顺”为判断标准。</p>
+      </div>
+      <div class="filterbar" style="margin-top:1.4rem">
+        <button class="chip js-share" type="button">分享本页</button>
+        <button class="chip js-copy" type="button">复制链接</button>
+        <button class="chip js-about" type="button">查看编辑团队</button>
+        <button class="chip js-submit" type="button">内容推荐入口</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>c17视频网</h3>
+        <p>专注高清短视频与原创影像的聚合与整理，用清晰的分类与克制的界面，让每一次观看都清晰、顺畅、有收获。</p>
+        <p>内容方向：城市影像 · 自然风光 · 手工技艺 · 日常记录 · 创作幕后</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#main">首页</a></li>
+          <li><a href="#channels">视频分类</a></li>
+          <li><a href="#selection">每日精选</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#channels">城市影像条目</a></li>
+          <li><a href="#channels">自然风光条目</a></li>
+          <li><a href="#channels">手工技艺条目</a></li>
+          <li><a href="#news">站内资讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#contact">关于我们</a></li>
+          <li><a href="#guide" class="js-report">内容异常反馈</a></li>
+          <li><a href="#contact" class="js-submit">内容推荐入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 c17视频网 · 高清短视频在线观看与原创影像聚合</span>
+      <span>页面更新：2026年12月3日 · 移动端优先响应式体验</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floating">
+  <button id="toTop" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <form id="modalForm">
+      <div id="modalFields"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-sm" id="modalCancel">关闭</button>
+        <button type="submit" class="btn-sm primary" id="modalOk">确定</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索联动 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filterbar .chip[data-filter]'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter.toLowerCase()) !== -1;
+      var matchQuery = !q || title.indexOf(q) !== -1 || tags.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var ok = matchTag && matchQuery;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyNote.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('on');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchForm = document.getElementById('searchForm');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var shown = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+    showToast(shown > 0 ? '已筛选出 ' + shown + ' 条相关内容' : '没有找到匹配内容，试试其他关键词');
+    if(shown > 0) document.getElementById('channels').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10) || 0;
+      if(btn.classList.contains('on')){
+        b.textContent = n - 1;
+        btn.classList.remove('on');
+      }else{
+        b.textContent = n + 1;
+        btn.classList.add('on');
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.js-fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.js-copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){ fallbackCopy(url); });
+      }else{
+        fallbackCopy(url);
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{
+      document.execCommand('copy');
+      showToast('链接已复制到剪贴板');
+    }catch(err){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.querySelectorAll('.js-share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.share){
+        navigator.share({title:'c17视频网', text:'高清短视频与原创影像聚合平台', url:url}).catch(function(){});
+      }else{
+        showToast('可复制当前链接分享给朋友');
+      }
+    });
+  });
+
+  /* 弹窗通用 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalFields = document.getElementById('modalFields');
+  var modalForm = document.getElementById('modalForm');
+  var modalCancel = document.getElementById('modalCancel');
+
+  function openModal(title, text, fieldsHtml, okText){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalFields.innerHTML = fieldsHtml || '';
+    document.getElementById('modalOk').textContent = okText || '确定';
+    modal.classList.add('show');
+    var first = modal.querySelector('input,textarea');
+    if(first) first.focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+
+  modalCancel.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  modalForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var inputs = modal.querySelectorAll('input,textarea');
+    var ok = true;
+    inputs.forEach(function(i){ if(!i.value.trim()) ok = false; });
+    if(!ok){ showToast('请先填写完整信息'); return; }
+    closeModal();
+    showToast('提交成功，感谢你的反馈');
+    modalForm.reset();
+  });
+
+  /* 举报反馈弹窗 */
+  document.querySelectorAll('.js-report').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      if(btn.tagName === 'A') e.preventDefault();
+      openModal('内容异常反馈',
+        '请简述你发现的问题，编辑团队会在一个工作日内复核。',
+        '<input type="text" placeholder="涉及的条目标题（例如：晨光里的城市街角）" aria-label="条目标题">' +
+        '<textarea rows="4" placeholder="问题描述，例如描述与实际内容不符、画面不清晰等" aria-label="问题描述"></textarea>',
+        '提交反馈');
+    });
+  });
+
+  /* 关于/作者弹窗 */
+  document.querySelectorAll('.js-about').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal('c17视频网编辑团队',
+        '内容由影像整理组与版式组共同维护：整理组负责条目收录、标签归并与描述核查；版式组负责页面结构、移动端适配与加载性能。团队日常关注城市影像、自然风光、手工技艺、日常记录与创作幕后五个方向。',
+        '', '知道了');
+      document.getElementById('modalFields').innerHTML = '';
+      document.getElementById('modalOk').textContent = '知道了';
+    });
+  });
+
+  /* 投稿入口弹窗 */
+  document.querySelectorAll('.js-submit').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      if(btn.tagName === 'A') e.preventDefault();
+      openModal('内容推荐入口',
+        '欢迎提交你拍摄或整理的影像内容，请填写基本信息，编辑会与你联系确认细节。',
+        '<input type="text" placeholder="内容主题（例如：港口清晨的雨雾）" aria-label="内容主题">' +
+        '<input type="text" placeholder="时长与画质，例如 5:20 / 1080P" aria-label="时长与画质">' +
+        '<textarea rows="3" placeholder="内容简介与观看要点" aria-label="内容简介"></textarea>',
+        '提交推荐');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.c17shipin.example/#website",
+      "name": "c17视频网",
+      "alternateName": "c17视频网高清短视频与原创影像平台",
+      "url": "https://www.c17shipin.example/",
+      "inLanguage": "zh-CN",
+      "description": "c17视频网是专注高清短视频与原创影像聚合的中文视频平台，提供精选视频资源分类浏览与每日推荐。",
+      "publisher": { "@id": "https://www.c17shipin.example/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.c17shipin.example/#organization",
+      "name": "c17视频网",
+      "url": "https://www.c17shipin.example/",
+      "description": "c17视频网专注高清短视频与原创影像的聚合与整理，内容方向包括城市影像、自然风光、手工技艺、日常记录与创作幕后。",
+      "foundingDate": "2026-12-03"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.c17shipin.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "c17视频网的内容是如何整理的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "平台以标签体系组织内容，每个条目包含主题分类、时长、画质标识与简短观看建议，并在收录时核查画面清晰度、音频完整性与描述一致性。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "搜索没有结果怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以缩短关键词，只保留一个核心标签进行筛选，或清除当前选中的标签后重新浏览全部条目。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "收藏与点赞有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "点赞代表对内容的认可，数字即时变化；收藏是为自己留存待看清单，便于之后回到条目继续观看。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何反馈内容异常或描述不符？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "点击页面上的提交反馈按钮打开反馈窗口，填写问题类型与简要说明后提交，编辑团队会在一个工作日内复核。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
